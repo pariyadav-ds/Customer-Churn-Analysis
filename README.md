@@ -2,6 +2,7 @@
 
 ### Telecom Customer Retention Analysis using Python, SQL & Streamlit
 
+<<<<<<< HEAD
 ## 📌 Project Overview
 
 Customer Churn Analysis is a data analytics project that explores customer behaviour and identifies patterns associated with customer churn in the telecommunications industry.
@@ -22,10 +23,19 @@ The project analyses customer data to understand why customers leave a service a
 - Python
 - Pandas
 - NumPy
+=======
+## Project Overview
+This project analyses customer churn in a telecommunications company to identify customer retention patterns and understand factors influencing customer loss.
+
+## Tools & Technologies
+- Python
+- Pandas
+>>>>>>> 957ac9d (Add project README)
 - Matplotlib
 - Seaborn
 - SQL
 - Streamlit
+<<<<<<< HEAD
 - Plotly
 
 ## 📂 Project Structure
@@ -101,17 +111,48 @@ Windows:
 ```
 
 **4. Install dependencies**
+=======
+
+## Project Workflow
+1. Data cleaning and preprocessing
+2. Exploratory Data Analysis (EDA)
+3. Customer churn analysis
+4. SQL-based data querying
+5. Data visualization
+6. Interactive dashboard development
+
+## Key Business Insights
+- Approximately 26.54% of customers have churned.
+- Customers who churn have higher average monthly charges.
+- Customer tenure is analysed to understand retention patterns.
+
+## Project Structure
+- `data/` – Dataset
+- `notebooks/` – Python analysis and business insights
+- `sql/` – SQL queries
+- `dashboard/` – Streamlit dashboard and visualizations
+- `main.py` – Main project file
+
+## How to Run
+
+Install dependencies:
+>>>>>>> 957ac9d (Add project README)
 
 ```bash
 pip install -r requirements.txt
 ```
 
+<<<<<<< HEAD
 **5. Run the dashboard**
+=======
+Run the dashboard:
+>>>>>>> 957ac9d (Add project README)
 
 ```bash
 streamlit run dashboard/app.py
 ```
 
+<<<<<<< HEAD
 ## 💡 Conclusion
 
 This project demonstrates the application of Python, SQL and data visualisation techniques to analyse customer churn and identify useful business insights.
@@ -122,3 +163,7 @@ It highlights how data-driven analysis can support better customer retention str
 
 **Author:** Pari Yadav  
 **GitHub:** [pariyadav-ds](https://github.com/pariyadav-ds)
+=======
+## Conclusion
+This project demonstrates how Python, SQL and data visualization can be used to analyse customer behaviour and support data-driven business decisions.
+>>>>>>> 957ac9d (Add project README)
