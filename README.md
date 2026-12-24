@@ -2,7 +2,6 @@
 
 ### Telecom Customer Retention Analysis using Python, SQL & Streamlit
 
-<<<<<<< HEAD
 ## 📌 Project Overview
 
 Customer Churn Analysis is a data analytics project that explores customer behaviour and identifies patterns associated with customer churn in the telecommunications industry.
@@ -23,19 +22,16 @@ The project analyses customer data to understand why customers leave a service a
 - Python
 - Pandas
 - NumPy
-=======
 ## Project Overview
 This project analyses customer churn in a telecommunications company to identify customer retention patterns and understand factors influencing customer loss.
 
 ## Tools & Technologies
 - Python
 - Pandas
->>>>>>> 957ac9d (Add project README)
 - Matplotlib
 - Seaborn
 - SQL
 - Streamlit
-<<<<<<< HEAD
 - Plotly
 
 ## 📂 Project Structure
@@ -111,7 +107,6 @@ Windows:
 ```
 
 **4. Install dependencies**
-=======
 
 ## Project Workflow
 1. Data cleaning and preprocessing
@@ -142,9 +137,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-<<<<<<< HEAD
 **5. Run the dashboard**
-=======
 Run the dashboard:
 >>>>>>> 957ac9d (Add project README)
 
@@ -152,7 +145,6 @@ Run the dashboard:
 streamlit run dashboard/app.py
 ```
 
-<<<<<<< HEAD
 ## 💡 Conclusion
 
 This project demonstrates the application of Python, SQL and data visualisation techniques to analyse customer churn and identify useful business insights.
