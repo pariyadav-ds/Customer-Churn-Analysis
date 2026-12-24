@@ -80,6 +80,21 @@ The analysis also explores differences in customer tenure and churn across contr
 - Customer tenure versus churn.
 - Interactive contract-type filtering.
 
+## 📊 Project Visualizations
+
+### Customer Churn Distribution
+![Churn Distribution](dashboard/churn_distribution.png)
+
+### Churn by Contract
+![Churn by Contract](dashboard/churn_by_contract.png)
+
+### Monthly Charges
+![Monthly Charges](dashboard/monthly_charges.png)
+
+### Tenure vs Churn
+![Tenure vs Churn](dashboard/tenure_vs_churn.png)
+  
+
 ## 🚀 How to Run the Project
 
 **1. Clone the repository**
